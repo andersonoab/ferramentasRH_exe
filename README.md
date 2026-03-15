@@ -12,6 +12,12 @@ Projeto desenvolvido por **Anderson Marinho | Igarapé Digital**.
     --packages pandas,customtkinter,openpyxl,pyxlsb,pikepdf,pdfplumber,pypdf,PyPDF2,win32com,pythoncom `
     --includes tkinter,customtkinter,pandas,openpyxl,pyxlsb,pikepdf,pdfplumber,pypdf,PyPDF2,win32com,pythoncom
 
+# DOWNLOAD .ZIP
+
+Baixe a versão compilada da ferramenta no link abaixo:
+
+https://drive.google.com/file/d/1dTdcsBBC0Y7NYuhieFAlq1xkKdthaY-q/view?usp=sharing
+
 # Objetivo da Ferramenta
 
 Automatizar o processo de:
