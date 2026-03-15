@@ -6,7 +6,11 @@ O sistema lê **qualquer PDF**, identifica o **CPF diretamente no conteúdo do d
 
 Projeto desenvolvido por **Anderson Marinho | Igarapé Digital**.
 
----
+--- python -m cx_Freeze EnviarEmailIRRF_v2_0_ctk.py `
+    --target-dir dist_enviar_email_irrf `
+    --base-name Win32GUI `
+    --packages pandas,customtkinter,openpyxl,pyxlsb,pikepdf,pdfplumber,pypdf,PyPDF2,win32com,pythoncom `
+    --includes tkinter,customtkinter,pandas,openpyxl,pyxlsb,pikepdf,pdfplumber,pypdf,PyPDF2,win32com,pythoncom
 
 # Objetivo da Ferramenta
 
